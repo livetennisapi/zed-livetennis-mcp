@@ -3,6 +3,11 @@
 All notable changes to this extension are documented here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [0.2.1] - 2026-12-11
+
+### Changed
+- Reworded the README and install notes for the charting tools. No code changes.
+
 ## [0.2.0] - 2026-08-07
 
 ### Added
