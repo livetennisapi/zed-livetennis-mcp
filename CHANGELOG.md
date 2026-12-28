@@ -3,6 +3,18 @@
 All notable changes to this extension are documented here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [0.2.2] - 2026-12-28
+
+### Changed
+- The README tool table and the tool count are written from
+  `tools.manifest.json` by `scripts/sync-tools.mjs`. CI fails when they are
+  stale or when a count is typed by hand. The list now has 25 tools and adds
+  `player_stats` (PRO).
+- The setup notes point to the README for the tool list instead of a copy of it.
+- `tools.manifest.json` is the file `livetennisapi-mcp` 1.7.3 ships. The extension
+  installs the newest release, so `node scripts/sync-tools.mjs --fetch` refreshes it
+  from npm latest.
+
 ## [0.2.1] - 2026-12-11
 
 ### Changed
