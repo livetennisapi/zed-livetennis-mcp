@@ -4,10 +4,13 @@
 [![license: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
 Registers the [Live Tennis API](https://livetennisapi.com) MCP server as a context server in
-[Zed](https://zed.dev), giving the agent panel real-time and historical tennis for ATP, WTA,
-Challenger, ITF and juniors: live scores, players, fixtures and tournaments on the free plan;
-recent results, a 1968–2022 archive and head-to-heads on BASIC; odds, events and rankings on PRO;
-in-play statistics, charting and model analysis on ULTRA — 24 read-only tools.
+[Zed](https://zed.dev). The agent panel gets real-time and historical tennis for ATP, WTA,
+Challenger, ITF and juniors.
+
+Live scores, players, fixtures and tournaments are on the free plan. Recent
+results, the 1968 to 2022 archive and head-to-heads need BASIC. Match timelines,
+market prices, ranking tables and player records need PRO. In-play statistics,
+charting, rankings as of a date and model analysis need ULTRA.
 
 ## Installation
 
@@ -38,38 +41,42 @@ npm package is installed and kept up to date automatically by Zed — you do not
 
 ## Tools
 
-All 24 tools are **read-only**.
+<!-- livetennisapi-mcp:table begin (written by scripts/sync-tools.mjs from tools.manifest.json, do not edit) -->
+All 25 tools are read-only. A tool above your plan is not an error. It answers with a plain-English note naming the plan it needs.
 
-| Tool | Description | Plan |
-|------|-------------|------|
-| `get_live_matches` | Matches currently in play | Free |
-| `get_upcoming_matches` | Matches scheduled to start soon | Free |
-| `get_match` | Full detail for one match | Free |
-| `get_match_score` | Current score for one match — fastest read | Free |
-| `search_players` | Find players by name | Free |
-| `get_player` | Profile, ranking, country, handedness | Free |
-| `get_fixtures` | Scheduled fixtures | Free |
-| `search_tournaments` | Tournament catalogue — surface, location, category | Free |
-| `get_tournament` | One tournament by its stable id | Free |
-| `check_api_status` | Check reachability and which plan your key is on | Free |
-| `get_recent_results` | Recently completed matches | Basic |
-| `search_archive_matches` | Results archive (1968–2022) with ranks and seeds at the time | Basic |
-| `get_archive_match` | One archive result, with serve stats where the era recorded them | Basic |
-| `search_archive_players` | Archive player bios — hand, DOB, career-high rank | Basic |
-| `get_archive_career` | Career W-L, titles and serve aggregates over the archive | Basic |
-| `get_h2h` | Cross-era head-to-head — archive + current, one record | Basic |
-| `get_match_events` | Match timeline: breaks, games won, momentum runs | Pro |
-| `get_match_odds` | Match-winner market prices (bid/ask/mid) | Pro |
-| `get_rankings` | Full published ranking table per system (ATP, WTA, ITF circuits), any week | Pro |
-| `get_player_rankings` | Point-in-time ranking records for specific players, as of any date | Ultra |
-| `get_match_statistics` | In-play statistics — aces, serve split, hold/break %, break points | Ultra |
-| `get_charting_player` | Career shot-level profile from charting data | Ultra |
-| `get_charting_match` | One charted match, every stat family, per-set split | Ultra |
-| `get_match_analysis` | Model analysis and win probability | Ultra |
+| Tool | Title | Plan |
+|------|-------|------|
+| `get_live_matches` | Live matches | Free |
+| `get_upcoming_matches` | Upcoming matches | Free |
+| `get_match` | Match detail | Free |
+| `get_match_score` | Match score | Free |
+| `search_players` | Search players | Free |
+| `get_player` | Player profile | Free |
+| `get_fixtures` | Fixture schedule | Free |
+| `search_tournaments` | Tournament catalogue | Free |
+| `get_tournament` | Tournament detail | Free |
+| `get_recent_results` | Recent results | Basic or any History plan |
+| `search_archive_matches` | Results archive (1968–2022) | Basic or any History plan |
+| `get_archive_match` | Archive result detail | Basic or any History plan |
+| `search_archive_players` | Archive player bios | Basic or any History plan |
+| `get_archive_career` | Archive career aggregates | Basic or any History plan |
+| `get_h2h` | Head-to-head | Basic or any History plan |
+| `get_match_events` | Match timeline | Pro |
+| `get_match_odds` | Match market prices | Pro |
+| `get_rankings` | Rankings listing | Pro |
+| `player_stats` | Player record and splits | Pro |
+| `get_match_analysis` | Model analysis | Ultra |
+| `get_player_rankings` | Player rankings as of a date | Ultra |
+| `get_match_statistics` | Match statistics | Ultra |
+| `get_charting_player` | Charting: player career profile | Ultra |
+| `get_charting_match` | Charting: one match, every stat family | Ultra |
+| `check_api_status` | API status and plan | No key needed |
 
-The six Basic history tools are also unlocked by any History plan, which works on top of a free
-key. Tools above your plan are not errors: they return a plain-English note explaining which plan
-is needed. Run `check_api_status` to see which plan your key is on.
+Generated from the tool list of `livetennisapi-mcp` 1.7.3.
+<!-- livetennisapi-mcp:table end -->
+
+Any History plan also covers the Basic history tools, on top of a free key. Run
+`check_api_status` to see which plan your key is on.
 
 ## Quotas
 
