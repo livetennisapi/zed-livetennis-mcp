@@ -2,8 +2,10 @@
 
 Gives Zed's agent real-time and historical tennis data. Live scores, players, fixtures and
 tournaments are on the free plan. Recent results, the 1968 to 2022 archive and head-to-heads need
-BASIC. Match timelines, market prices, ranking tables and player records need PRO. In-play
-statistics, charting, rankings as of a date and model analysis need ULTRA.
+BASIC. Match timelines, market prices, ranking tables, player records, in-play statistics,
+charting, rankings as of a date and model analysis need ULTRA. Match timelines, market prices,
+ranking tables and player records were on PRO until 30 December 2026. A Pro subscription that was
+active when the change took effect keeps these while it runs.
 
 ## 1. Get an API key
 
