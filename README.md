@@ -1,11 +1,23 @@
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/livetennisapi/.github/main/profile/banner.jpg" alt="Live Tennis API" width="640">
+
 # Live Tennis MCP Server — Zed Extension
 
-[![ci](https://github.com/livetennisapi/zed-livetennis-mcp/actions/workflows/ci.yml/badge.svg)](https://github.com/livetennisapi/zed-livetennis-mcp/actions/workflows/ci.yml)
-[![license: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+**Zed extension for the [Live Tennis API](https://livetennisapi.com).**
 
 Registers the [Live Tennis API](https://livetennisapi.com) MCP server as a context server in
 [Zed](https://zed.dev). The agent panel gets real-time and historical tennis for ATP, WTA,
 Challenger, ITF and juniors.
+
+[![ci](https://github.com/livetennisapi/zed-livetennis-mcp/actions/workflows/ci.yml/badge.svg)](https://github.com/livetennisapi/zed-livetennis-mcp/actions/workflows/ci.yml)
+[![license: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+
+[**Documentation**](https://docs.livetennisapi.com) · [**Pricing**](https://livetennisapi.com/pricing) · [**Get a free API key**](https://livetennisapi.com/subscribe/free)
+
+</div>
+
+---
 
 Live scores, players, fixtures and tournaments are on the free plan. Recent
 results, the 1968 to 2022 archive and head-to-heads need BASIC. Match timelines,
